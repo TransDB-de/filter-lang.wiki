@@ -52,11 +52,14 @@ Matches or compares a number.
 Has the forms:
 
 `number`
-`number-not`
-`number-larger`
 `number-smaller`
+`number-larger`
 
 Which can all be defined at once with the "suffixes" array in that order.
+
+Also has the inverted form:
+
+`number-not`
 
 ## location
 
