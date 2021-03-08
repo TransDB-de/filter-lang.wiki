@@ -162,4 +162,4 @@ Now our users can filter the database with filters like:
 
 ### More Filter Types
 
-Read on in the section [Filter Types](./Filter_Types.md).
+Read on in the section [Filter Types](https://github.com/TransDB-de/filter-lang/wiki/Filter-Types).
