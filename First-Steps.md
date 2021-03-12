@@ -1,16 +1,12 @@
 ## Installing
 
-Add the following to your .npmrc file in your root directory:
+Install the package with:
 
-`@transdb-de:registry=https://npm.pkg.github.com`
-
-Then, install the package with:
-
-`npm install filter-lang@transdb-de/filter-lang`
+`npm install @transdb-de/filter-lang`
 
 You can now use it in your code with:
 
-`import * as filterLang from "filter-lang"`
+`import * as filterLang from "@transdb-de/filter-lang"`
 
 ## Getting Started
 
@@ -23,7 +19,7 @@ The language object can now parse strings, to the intermediate format, ready to 
 Using typescript, this can be achieved as follows:
 
 ``` typescript
-import FilterLang from "filter-lang";
+import FilterLang from "@transdb-de/filter-lang";
 
 const myDefinition: FilterLang.LanguageDefinition = [
   // your custom filter objects
@@ -39,7 +35,7 @@ const parsedObj = myLanguage.parse(userInput);
 On the server, it can then be compiled, and sent to the Database:
 
 ``` typescript
-import FilterLang from "filter-lang";
+import FilterLang from "@transdb-de/filter-lang";
 
 const pipeline = FilterLang.Compiler.compileToMongoDB(parsedObj);
 
