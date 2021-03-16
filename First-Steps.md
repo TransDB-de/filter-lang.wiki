@@ -2,7 +2,7 @@
 
 Install the package with:
 
-`npm install @transdb-de/filter-lang`
+`npm install transdb-de/filter-lang`
 
 You can now use it in your code with:
 
